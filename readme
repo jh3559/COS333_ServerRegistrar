@@ -1,0 +1,63 @@
+Your full name and netid and your teammate's full name and netid.
+
+Jianing Huo jh3558
+Chloe Clerc cc9830
+
+A paragraph describing your contribution, and another paragraph
+describing your teammate's contribution. Please be thorough; we're
+looking for two substantial paragraphs, not a sentence or two. (If
+you worked alone, then you should skip this section.)
+
+Chloe - I adapted regdetails.py from assignment 1. I also wrote
+the details portion of regserver.py. Finally, I made some 
+edits to regserver.py's main().
+
+Jay - I adapted regoverviews.py from assignment 1. I also wrote
+the overviews portion of regserver.py. Finally, I wrote most of  
+regserver.py's main().
+
+A description of the help that you received from other people (other
+than the course instructors) while doing the assignment. Write "None"
+to indicate that you received no help from other people (other than
+the course instructors).
+
+Went to Raluca's office hours on Friday, Oct 5th for help on
+how server and client should communicate with each other and
+how our program should access the database.
+
+A description of the written sources of information (other than the
+lecture material) that you used while doing the assignment. Write
+"None" to indicate that you used no written sources of information
+(other than the lecture material).
+
+https://www.w3schools.com/python/ref_string_strip.asp
+
+A description of the help that you received from generative AI while
+doing the assignment. Write "None" to indicate that you received no
+help from generative AI.
+
+None
+
+An indication of how much time you spent doing the assignment.
+
+20 hours. 
+
+Your assessment of the assignment: Did it help you to learn? What did
+it help you to learn? Do you have any suggestions for improvement? Etc.
+
+It was challenging but a good chance to review/ learn more about sockets. 
+
+(Optionally) Any information that will help us to grade your work in
+the most favorable light. In particular you must describe all known
+bugs.
+
+None
+
+Your answer to the two questions provided in the assignment
+specification.
+
+Regserver is better when IO delays are heavy because
+each client gets its own thread. 
+
+It is not necessarily better when C delays are heavy (because
+all threads share the same CPU).
